@@ -1,1 +1,3 @@
 langchain-mistralai
+python-dotenv
+langchain
